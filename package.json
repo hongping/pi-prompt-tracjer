@@ -1,0 +1,14 @@
+{
+  "name": "pi-prompt-tracker",
+  "version": "1.0.0",
+  "description": "Track complete prompts sent to the LLM gateway — system prompt, tools, messages, responses, and usage",
+  "keywords": ["pi-package", "prompt-tracker", "logging", "debugging", "caching"],
+  "license": "MIT",
+  "type": "module",
+  "peerDependencies": {
+    "@earendil-works/pi-coding-agent": "*"
+  },
+  "pi": {
+    "extensions": ["./extensions/prompt-tracker.ts"]
+  }
+}
